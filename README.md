@@ -30,7 +30,7 @@
 ## 📥 How to Download & Install
 
 1. Open the **[Releases](https://github.com/paragkumarbarman/GlobalWorks-App/releases/latest)** page.
-2. Under **Assets**, tap **`GlobalWorks-v1.9.0.apk`** to download.
+2. Under **Assets**, tap **`GlobalWorks-v1.9.0-release.apk`** to download.
 3. Open the downloaded `.apk` file.
 4. If Android asks *"Install unknown apps"*, tap **Settings** → enable **Allow from this source** → tap **Install**.
 
