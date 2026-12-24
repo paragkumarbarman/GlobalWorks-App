@@ -6,7 +6,7 @@
 [![Platform](https://img.shields.io/badge/Android-7.0%2B%20to%2016-16161B?style=for-the-badge&logo=android&logoColor=F5F2EB)](https://github.com/paragkumarbarman/GlobalWorks-App/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/paragkumarbarman/GlobalWorks-App/total?color=E11D48&label=Total%20Installs&style=for-the-badge)](https://github.com/paragkumarbarman/GlobalWorks-App/releases)
 
-**All-in-One 2026 Obsidian Expressive Ad-Free Media Browser, Multi-Threaded Downloader, Offline Player, PIN Vault & WhatsApp / Business Deleted + Edit Recovery**
+**All-in-One 2026 Obsidian Expressive Ad-Free Media Browser (with Smart Anti-Stutter Video Pre-Buffer), Multi-Threaded Downloader, Offline Player, PIN Vault & WhatsApp / Business Deleted + Edit Recovery**
 
 [⬇️ Download Latest APK (Releases)](https://github.com/paragkumarbarman/GlobalWorks-App/releases/latest) • [💬 WA Recovery Setup Guide](#-whatsapp--wa-business-recovery-setup-guide) • [🔒 Restricted Setting Unlock](#-how-to-unlock-restricted-setting-android-1316)
 
@@ -18,6 +18,7 @@
 
 | Feature | What It Does |
 | :--- | :--- |
+| **🚀 Anti-Stutter Video Pre-Buffer** | Proactively pre-fetches upcoming video & HLS chunks ahead of playback so website and YouTube Hub videos stream smoothly without constant buffering. |
 | **🌐 Ad-Free Media Browser + Home Bar** | Smart stream detection, ad blocking, multi-tab switcher, customizable **1-tap Home Button**, and built-in YouTube Hub playback. |
 | **🔊 In-App System Sound Control** | Adjust your phone's real media volume (`Vol -` / `Vol +` / Slider / Mute) directly inside Explore, Browser, Audio & Video Players. |
 | **⚡ Fast Multi-Threaded Downloads** | Resume-ready video/MP3 downloads with batch playlists, queue controls, rename, debounced search & offline storage stats. |
@@ -31,7 +32,7 @@
 ## 📥 How to Download & Install
 
 1. Open the **[Releases](https://github.com/paragkumarbarman/GlobalWorks-App/releases/latest)** page.
-2. Under **Assets**, tap **`GlobalWorks-v2.0.0-release.apk`** to download.
+2. Under **Assets**, tap **`GlobalWorks-v2.1.0-release.apk`** to download.
 3. Open the downloaded `.apk` file.
 4. If Android asks *"Install unknown apps"*, tap **Settings** → enable **Allow from this source** → tap **Install**.
 
