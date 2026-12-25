@@ -6,7 +6,7 @@
 [![Platform](https://img.shields.io/badge/Android-7.0%2B%20to%2016-16161B?style=for-the-badge&logo=android&logoColor=F5F2EB)](https://github.com/paragkumarbarman/GlobalWorks-App/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/paragkumarbarman/GlobalWorks-App/total?color=E11D48&label=Total%20Installs&style=for-the-badge)](https://github.com/paragkumarbarman/GlobalWorks-App/releases)
 
-**All-in-One 2026 Obsidian Expressive Ad-Free Media Browser (with Smart Multi-Tab Popups, Website Ad & Popunder Shield, Reader Mode & Anti-Stutter Video Pre-Buffer), Multi-Threaded Downloader, Offline Player, PIN Vault & WhatsApp / Business Deleted + Edit Media Recovery**
+**All-in-One 2026 Obsidian Expressive Ad-Free Media Browser (with Parallel Multi-Connection Turbo Video Streaming, Smart Multi-Tab Popups, Website Ad & Popunder Shield, Reader Mode & 16 MB Pre-Buffer), Multi-Threaded Downloader, Offline Player, PIN Vault & WhatsApp / Business Recovery**
 
 [⬇️ Download Latest APK (Releases)](https://github.com/paragkumarbarman/GlobalWorks-App/releases/latest) • [💬 WA Recovery Setup Guide](#-whatsapp--wa-business-recovery-setup-guide) • [🔒 Restricted Setting Unlock](#-how-to-unlock-restricted-setting-android-1316)
 
@@ -18,10 +18,10 @@
 
 | Feature | What It Does |
 | :--- | :--- |
-| **💬 WA & WA Business Recovery** | Auto-captures incoming messages, records full **Original → Edited** text revisions, and preserves **Deleted for Everyone** texts, **photos, videos, voice notes & documents**. |
+| **🚀 Parallel Turbo Video Streaming** | Opens **4–8 simultaneous parallel network connections** across video chunks + **16 MB read-ahead buffer** so website and YouTube Hub videos play smoothly at full speed without stalling. |
 | **🛡️ Website Ad & Pop-Under Shield** | Blocks website ad networks, trackers, banner slots, transparent click-hijack overlays & stealth pop-unders with live page counter & per-site toggle. |
 | **📑 Smart Multi-Tab Popups + 2026 UX** | Legitimate website popups open in dedicated tabs keeping your original page intact; includes thumb-zone controls, **Reader Mode**, **Find in Page** & long-press **New Tab / Background Tab**. |
-| **🚀 Anti-Stutter Video Pre-Buffer** | Proactively pre-fetches upcoming video & HLS chunks ahead of playback so website and YouTube Hub videos stream smoothly without constant buffering. |
+| **💬 WA & WA Business Recovery** | Auto-captures incoming messages, records full **Original → Edited** text revisions, and preserves **Deleted for Everyone** texts, **photos, videos, voice notes & documents**. |
 | **🔊 In-App System Sound Control** | Adjust your phone's real media volume (`Vol -` / `Vol +` / Slider / Mute) directly inside Explore, Browser, Audio & Video Players. |
 | **⚡ Fast Multi-Threaded Downloads** | Resume-ready video/MP3 downloads with batch playlists, queue controls, rename, debounced search & offline storage stats. |
 | **🟢 WhatsApp Status Saver** | Save photo and video statuses directly to your device gallery in 1 tap. |
@@ -33,7 +33,7 @@
 ## 📥 How to Download & Install
 
 1. Open the **[Releases](https://github.com/paragkumarbarman/GlobalWorks-App/releases/latest)** page.
-2. Under **Assets**, tap **`GlobalWorks-v2.3.0-release.apk`** to download.
+2. Under **Assets**, tap **`GlobalWorks-v2.4.0-release.apk`** to download.
 3. Open the downloaded `.apk` file.
 4. If Android asks *"Install unknown apps"*, tap **Settings** → enable **Allow from this source** → tap **Install**.
 
